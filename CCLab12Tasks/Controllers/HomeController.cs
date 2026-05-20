@@ -40,6 +40,14 @@ namespace CCLab12Tasks.Controllers
                     personality = "You are adventurous and ambitious.";
                     break;
 
+                case 5:
+                    personality = "You are intelligent and analytical.";
+                    break;
+
+                case 6:
+                    personality = "You are confident and fearless.";
+                    break;
+
                 default:
                     personality = "Unique personality!";
                     break;
